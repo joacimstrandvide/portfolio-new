@@ -23,7 +23,7 @@ export default function About() {
                         About Me
                     </h3>
                     <h4>
-                        Frontend developer from Sweden. I began programming in
+                        Developer and consultant from Sweden. I began programming in
                         2015 and mostly work with React and Svelte these days. I
                         enjoy building projects involving maps and data.
                         I also have a longstanding interest in cybersecurity,

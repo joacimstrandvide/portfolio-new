@@ -27,9 +27,3 @@
 .link:hover {
     border-color: #4a90d9;
 }
-
-.icon {
-    width: clamp(16px, 3vw, 20px);
-    height: clamp(16px, 3vw, 20px);
-    object-fit: contain;
-}

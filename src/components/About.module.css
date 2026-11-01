@@ -32,6 +32,13 @@
     line-height: 1.6;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+
+@media (min-width: 300px) {
+    .aboutMain {
+        max-width: 80dvw;
+    }
+}
+
 .emailButtonWrapper {
     display: flex;
     justify-content: center;

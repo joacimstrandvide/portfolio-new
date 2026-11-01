@@ -4,9 +4,7 @@ export default function Header({ setActiveSection }) {
     return (
         <>
             <header className={styled.headermain}>
-                <h1>
-                    Joacim Strandvide <strong>Frontend Developer</strong>
-                </h1>
+                <h1>Joacim Strandvide</h1>
             </header>
         </>
     )

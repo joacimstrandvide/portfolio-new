@@ -9,11 +9,6 @@ function Footer() {
                 rel="noopener noreferrer"
                 className={styled.link}
             >
-                <img
-                    src="./assets/linkedin.png"
-                    className={styled.icon}
-                    alt="LinkedIn"
-                />
                 LinkedIn
             </a>
 
@@ -23,11 +18,6 @@ function Footer() {
                 rel="noopener noreferrer"
                 className={styled.link}
             >
-                <img
-                    src="./assets/github.png"
-                    className={styled.icon}
-                    alt="GitHub"
-                />
                 GitHub
             </a>
         </footer>
